@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacy policy · Kolbeh</title>
+<link rel="icon" href="/assets/kolbeh_mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="/en/"><img src="/assets/kolbeh_mark.svg" alt="" width="36" height="24"> Kolbeh</a>
+    <nav class="lang" aria-label="Language"><a href="/fa/privacy.html" lang="fa" hreflang="fa">فارسی</a> · <a href="/de/privacy.html" lang="de" hreflang="de">Deutsch</a> · <span aria-current="true">English</span></nav>
+  </div>
+</header>
+<main>
+<p class="draft"><span dir="ltr">DRAFT — needs legal check before launch. ENTWURF — vor dem Start rechtlich prüfen lassen.</span><br><span lang="fa" dir="rtl">پیش‌نویس — قبل از انتشار بررسی حقوقی لازم است.</span></p>
+<h1>Privacy policy</h1>
+<p class="muted">Version: 2026-12-10. This draft is not legal advice; it must be checked by a lawyer before launch.</p>
+
+<h2>1. Who is responsible</h2>
+<p>The controller under the GDPR is:<br>
+<span class="placeholder">coming soon</span>.<br>
+Privacy questions: <a href="mailto:privacy@kolbeh.app">privacy@kolbeh.app</a>. More in the <a href="/en/impressum.html">legal notice</a>.</p>
+<h2>2. The short version</h2>
+<ul>
+  <li>Kolbeh is free. No ads, no ad tracking, no analytics, no crash reporting.</li>
+  <li>We store only what the app needs: your e-mail, a display name you choose, your listings, photos and chat messages.</li>
+  <li>Our database is in <strong>Frankfurt, Germany</strong> (Supabase).</li>
+  <li>Listings show only the city and district, never the exact address. Location data (GPS) is removed from photos on your phone before upload.</li>
+  <li>You can delete your account in the app at any time. This deletes your data, see <a href="#deletion">section 8</a>.</li>
+</ul>
+
+<h2>3. What we process and why</h2>
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Legal basis</th><th>How long</th></tr>
+<tr><td>E-mail address</td><td>Your account and sign-in with a 6-digit code</td><td>Art. 6(1)(b) GDPR (contract)</td><td>Until you delete your account</td></tr>
+<tr><td>Sign-in code and the e-mail that carries it</td><td>Sign-in</td><td>Art. 6(1)(b)</td><td>Code: 15 minutes. Sending log at Brevo: <span class="placeholder">to verify</span></td></tr>
+<tr><td>Google sign-in (optional): Google account id and e-mail</td><td>Sign in with your Google account</td><td>Art. 6(1)(b)</td><td>Until you delete your account. <strong>We do not store your Google name, photo or language</strong>; our database removes them.</td></tr>
+<tr><td>Display name (you choose it; it need not be your real name)</td><td>Shown in chats</td><td>Art. 6(1)(b)</td><td>Until you change it or delete your account</td></tr>
+<tr><td>Listings: type, city, district, title, description, prices, size, dates, status</td><td>Showing your listing to signed-in users; review by our team</td><td>Art. 6(1)(b)</td><td>Until you delete the listing or your account. Listings expire after 30 days unless renewed. <span class="placeholder">to verify: automatic deletion of old expired listings</span></td></tr>
+<tr><td>Listing photos (compressed, <strong>without location data</strong>)</td><td>Showing your listing</td><td>Art. 6(1)(b)</td><td>Like the listing</td></tr>
+<tr><td>Phone number (optional, separate field)</td><td>Shown only to signed-in users who tap "Show number", at most 20 different listings per day per user, never on the web</td><td>Art. 6(1)(b); Art. 6(1)(f) for the daily limit (protection against harvesting numbers)</td><td>Until you remove it or delete the listing or account. The record of who revealed a number: about 2 days</td></tr>
+<tr><td>Chat messages and conversations</td><td>Contact between people looking for a home and advertisers</td><td>Art. 6(1)(b)</td><td>Until one of the two people deletes their account</td></tr>
+<tr><td>Saved listings, blocked users</td><td>Your own lists</td><td>Art. 6(1)(b)</td><td>Until you remove them or delete your account</td></tr>
+<tr><td>Push token of your phone (only if you allow notifications)</td><td>Notifications about new messages and your listings. The notification shows the sender's display name but <strong>not the message text</strong>, and no listing title.</td><td>Art. 6(1)(a) (your permission on the phone) and (b)</td><td>Until you sign out on that phone or delete your account</td></tr>
+<tr><td>Reports, moderation decisions and their reasons, blocked accounts</td><td>Safety, stopping scams and illegal content (Digital Services Act)</td><td>Art. 6(1)(c) and (f)</td><td><span class="placeholder">to verify</span>. Decision records stay after account deletion without your user id.</td></tr>
+<tr><td>Salted hash of the e-mail of a <strong>banned</strong> account (not the e-mail itself)</td><td>A banned person cannot sign up again with the same e-mail</td><td>Art. 6(1)(f) (safety of other users)</td><td>Until the ban is lifted; <span class="placeholder">maximum to verify</span>. Kept after account deletion on purpose.</td></tr>
+<tr><td>Postal code typed in the listing form</td><td>Suggesting the district</td><td>Art. 6(1)(b)</td><td>Not stored</td></tr>
+<tr><td>App language and chosen city</td><td>Settings</td><td>Art. 6(1)(b)</td><td>Only on your phone</td></tr>
+</table>
+<p>Every listing is checked by our team before it is shown. Our server also checks listing texts automatically for contact data, words often used in scams and discriminating wording; a hit only marks the listing for the team, it does not make a decision on its own.</p>
+
+<h2>4. Who receives data (processors)</h2>
+<ul>
+  <li><strong>Supabase</strong> (database, sign-in, file storage, server functions). Servers in Frankfurt, Germany (AWS eu-central-1). Supabase Inc. is a US company; data processing agreement and EU standard contractual clauses. <span class="placeholder">to verify: DPA signed</span></li>
+  <li><strong>Brevo</strong> (Sendinblue SAS, France): sends the sign-in e-mails. <span class="placeholder">to verify: DPA, retention of sending logs</span></li>
+  <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland Ltd. / Google LLC): delivers push notifications to your phone. Transfers to the USA are possible (EU-US Data Privacy Framework). <span class="placeholder">to verify</span></li>
+  <li><strong>Google sign-in</strong>: if you choose it, Google confirms your identity to us under Google's own terms and privacy policy. Google is not our processor for this.</li>
+  <li><strong>Other users</strong> see what you publish: your listing, its photos and district, your display name in chats, and your phone number only as described above.</li>
+</ul>
+<p>We do not sell data and do not share it with advertisers.</p>
+
+<h2>5. Website</h2>
+<p>This website uses no cookies, no scripts and no outside fonts or services. The web host processes technical access data (IP address, time, page) to deliver the pages. <span class="placeholder">to verify: web host and its log retention</span></p>
+
+<h2>6. Your rights</h2>
+<p>You have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests (Art. 21). You can withdraw a permission at any time, for example notifications in your phone's settings. Write to <a href="mailto:privacy@kolbeh.app">privacy@kolbeh.app</a>.</p>
+<p>You may complain to a data protection authority, for example ours: <span class="placeholder">coming soon</span>.</p>
+
+<h2>7. Age</h2>
+<p>Kolbeh is only for people aged 18 or older.</p>
+
+<h2 id="deletion">8. Deleting your account</h2>
+<p>In the app: <em>My Kolbeh → Delete account</em>. This deletes your account, profile, listings, photos, phone number, chats and messages (for the other person too), saved listings and push tokens. Without the app: see <a href="/en/delete-account.html">Delete account</a>.</p>
+<p>What stays: records of moderation decisions without your user id, and for banned accounts the hash described above. Backups of the database are overwritten after <span class="placeholder">to verify (Supabase backup window)</span>.</p>
+
+<h2>9. Security</h2>
+<p>Connections are encrypted (HTTPS). Access rules in the database make sure that users only see what they are allowed to see. Our server logs contain no message texts, e-mails, names or photos.</p>
+
+<h2>10. Changes</h2>
+<p>We update this policy when the app changes. The date at the top shows the current version.</p>
+</main>
+<footer>
+  <nav><a href="/en/">Home</a> · <a href="/en/support.html">Help</a> · <a href="/en/privacy.html">Privacy</a> · <a href="/en/terms.html">Terms</a> · <a href="/en/impressum.html">Legal notice (Impressum)</a> · <a href="/en/delete-account.html">Delete account</a></nav>
+  <p class="muted">© Kolbeh · <span class="ltr">2026-12-10</span></p>
+</footer>
+</body>
+</html>
